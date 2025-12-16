@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact-form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Contact Us</h1>
+
+      <form action="" method="get">
+        <div class="first">
+          <label>
+            First Name <b>*</b> <input type="text" name="FN" id="fn" />
+          </label>
+        </div>
+
+        <div class="last">
+          <label>
+            Last Name <b>*</b><input type="text" name="LN" id="ln" />
+          </label>
+        </div>
+
+        <div class="email">
+          <label>
+            Email Address <b>*</b><input type="text" name="emali" id="email" />
+          </label>
+        </div>
+
+        <div class="query">Query Type <b>*</b></div>
+        <div class="radio">
+          <input type="radio" name="Query" id="radio_1" />
+          <label for="radio_1">General Enquiry</label>
+        </div>
+        <div class="radio">
+          <input type="radio" name="Support" id="radio_2" />
+          <label for="radio_2">Support Request</label>
+        </div>
+
+        <div class="message">
+          <label>
+            Message <b>*</b>
+            <textarea rows="4" cols="85"></textarea>
+          </label>
+        </div>
+
+        <div class="check">
+          <label
+            ><input type="checkbox" id="checkbox" /> I consent to being
+            contacted by the team <b>*</b>
+          </label>
+        </div>
+
+        <input type="submit" value="Submit" id="submit" />
+      </form>
+    </main>
+  </body>
+</html>
