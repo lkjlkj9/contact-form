@@ -1,55 +1,65 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contact-form</title>
     <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
     <main>
       <h1>Contact Us</h1>
 
-      <form action="" method="get">
+      <form action="" method="get" novalidate>
         <div class="first">
           <label>
-            First Name <b>*</b> <input type="text" name="FN" id="fn" />
+            First Name <b>*</b>
+            <input type="text" name="First_Name" id="fn" required />
           </label>
         </div>
 
         <div class="last">
           <label>
-            Last Name <b>*</b><input type="text" name="LN" id="ln" />
+            Last Name <b>*</b
+            ><input type="text" name="Last_Name" id="ln" required />
           </label>
         </div>
 
         <div class="email">
           <label>
-            Email Address <b>*</b><input type="text" name="emali" id="email" />
+            Email Address <b>*</b
+            ><input type="email" name="email" id="email" required />
           </label>
         </div>
 
         <div class="query">Query Type <b>*</b></div>
         <div class="radio">
-          <input type="radio" name="Query" id="radio_1" />
+          <input
+            type="radio"
+            name="Query_type"
+            id="radio_1"
+            value="General"
+            required
+          />
           <label for="radio_1">General Enquiry</label>
         </div>
         <div class="radio">
-          <input type="radio" name="Support" id="radio_2" />
+          <input type="radio" name="Query_type" id="radio_2" value="Support" />
           <label for="radio_2">Support Request</label>
         </div>
 
         <div class="message">
           <label>
             Message <b>*</b>
-            <textarea rows="4" cols="85"></textarea>
+            <textarea rows="4" cols="85" name="message" required></textarea>
           </label>
         </div>
 
         <div class="check">
-          <label
-            ><input type="checkbox" id="checkbox" /> I consent to being
-            contacted by the team <b>*</b>
+          <label>
+            <input type="checkbox" id="checkbox" name="consent" required /> I
+            consent to being contacted by the team <b>*</b>
           </label>
         </div>
 
